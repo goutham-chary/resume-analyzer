@@ -1,0 +1,3 @@
+node_modules/
+resume_analyzer.db
+.env
