@@ -5,7 +5,7 @@ export default function DetailsModal({ id, onClose }) {
     useEffect(() => { fetchDetail() }, [id])
     async function fetchDetail() {
         try {
-            const r = await fetch(`http://localhost:4000/api/resume/${id}`)
+            const r = await fetch(`https://resume-analyzer-57b4.onrender.com/api/resume/${id}`)
             const j = await r.json()
             setData(j)
         } catch (e) { console.error(e) }

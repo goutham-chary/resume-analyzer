@@ -12,7 +12,7 @@ export default function UploadTab() {
         setLoading(true); setError(null);
         const form = new FormData(); form.append('file', file);
         try {
-            const res = await fetch('http://localhost:4000/api/resume/upload', { method: 'POST', body: form });
+            const res = await fetch('https://resume-analyzer-57b4.onrender.com/api/resume/upload', { method: 'POST', body: form });
             const data = await res.json();
             if (!res.ok) throw new Error(data.error || 'Upload failed');
             setAnalysis(data.analysis);

@@ -10,7 +10,7 @@ export default function HistoryTab() {
     async function fetchHistory() {
         setLoading(true)
         try {
-            const r = await fetch('http://localhost:4000/api/resume/history')
+            const r = await fetch('https://resume-analyzer-57b4.onrender.com/api/resume/history')
             const j = await r.json()
             setRows(j)
         } catch (e) { console.error(e) }
